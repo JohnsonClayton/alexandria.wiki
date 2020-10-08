@@ -20,3 +20,5 @@ Welcome to the alexandria wiki! This python library was created to help simplify
  - R<sup>2</sup>
  - F<sub>1</sub>-score
 ### Models
+ - Literally any other types of models from other libraries
+ - Deep Learning models from Keras
